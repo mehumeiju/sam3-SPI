@@ -1,0 +1,17 @@
+dataset,target,metric,component,delta_pp
+REFUGE,OD,dice,NoBBox_D2_minus_D0,5.97
+REFUGE,OD,dice,BBox_D5_minus_D3,-0.09
+REFUGE,OD,dice,interaction,-6.06
+REFUGE,OD,iou,NoBBox_D2_minus_D0,9.47
+REFUGE,OD,iou,BBox_D5_minus_D3,-0.16
+REFUGE,OD,iou,interaction,-9.64
+REFUGE,OC,dice,NoBBox_D2_minus_D0,6.72
+REFUGE,OC,dice,BBox_D5_minus_D3,-0.08
+REFUGE,OC,dice,interaction,-6.81
+REFUGE,OC,iou,NoBBox_D2_minus_D0,9.87
+REFUGE,OC,iou,BBox_D5_minus_D3,-0.14
+REFUGE,OC,iou,interaction,-10.01
+RIM-ONE-DL,OD,dice,NoBBox_D2_minus_D0,0.31
+RIM-ONE-DL,OD,iou,NoBBox_D2_minus_D0,0.55
+RIM-ONE-DL,OC,dice,NoBBox_D2_minus_D0,0.45
+RIM-ONE-DL,OC,iou,NoBBox_D2_minus_D0,-0.08

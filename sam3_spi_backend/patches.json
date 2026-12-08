@@ -1,0 +1,134 @@
+{
+  "version": "1.1.4",
+  "upstream_commit": "5656d47bef4f48f9b1952b2a30cde9594b3f7d39",
+  "files": [
+    {
+      "path": "sam3/sam3/model/data_misc.py",
+      "upstream_sha256": "b245774977bbb1ad408023892e235c2130dd1d61806437874aeadf4701ce6670",
+      "operations": [
+        {
+          "op": "replace_once",
+          "old": "    is_valid_segment__type = torch.bool\n",
+          "new": "    is_valid_segment__type = torch.bool\n\n    # Original category of each packed target, for OD/OC metrics.\n    original_category_id: MyTensor\n    original_category_id__type = torch.int\n"
+        }
+      ],
+      "result_sha256": "9a2f5213b826e4616479abebe17fe1eb6db4f5adacee3daa119872ea87bdb731"
+    },
+    {
+      "path": "sam3/sam3/train/data/collator.py",
+      "upstream_sha256": "987b412ba57153dae902ce50417de85003bc209098882964835aef2e97a8738b",
+      "operations": [
+        {
+          "op": "replace_once",
+          "old": "            is_valid_segment=[],\n",
+          "new": "            is_valid_segment=[],\n            original_category_id=[],\n"
+        },
+        {
+          "op": "replace_once",
+          "old": "            current_out_object_ids = []\n",
+          "new": "            current_out_object_ids = []\n            current_out_category_ids = []\n            category_id = int(q.inference_metadata.original_category_id)\n"
+        },
+        {
+          "op": "replace_once",
+          "old": "                current_out_object_ids.append(object_id)\n",
+          "new": "                current_out_object_ids.append(object_id)\n                current_out_category_ids.append(category_id)\n"
+        },
+        {
+          "op": "replace_once",
+          "old": "            find_targets[stage_id].object_ids.extend(current_out_object_ids)\n",
+          "new": "            find_targets[stage_id].object_ids.extend(current_out_object_ids)\n            find_targets[stage_id].original_category_id.extend(current_out_category_ids)\n"
+        }
+      ],
+      "result_sha256": "896d195bb715f82f46095ca56351efbdc9e9b8a86c95ca6648b2a6b43d0a5779"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_image.py",
+      "upstream_sha256": "88c71229c75b1b148c622a98a9ab096c3582d6ff8219eadb16eb70fa35a680f9",
+      "operations": [
+        {
+          "op": "replace_once",
+          "old": "        return batched_targets\n",
+          "new": "        if getattr(targets, \"original_category_id\", None) is not None:\n            batched_targets[\"original_category_id\"] = targets.original_category_id.view(-1)\n        return batched_targets\n"
+        }
+      ],
+      "result_sha256": "65f6f4e3cc14b81ecb048f5626bd2d9ac7a96f8988d5370badd7e8dc44719db8"
+    },
+    {
+      "path": "sam3/sam3/train/data/coco_json_loaders.py",
+      "upstream_sha256": "3dac409b81b021384870303b88dd97db39edcf4ce18b75a64edd8f07bfdf8ccb",
+      "operations": [
+        {
+          "op": "replace_definition",
+          "qualified_name": "load_coco_and_group_by_image",
+          "source": "def load_coco_and_group_by_image(json_path: str) -> Tuple[List[Dict], Dict[int, str], Dict[int, List[Dict]]]:\n    \"\"\"\n    Load COCO JSON file and group annotations by image.\n\n    Args:\n        json_path (str): Path to COCO JSON file.\n\n    Returns:\n        Tuple containing:\n            - List of dicts with 'image' and 'annotations' keys\n            - Dict mapping category IDs to category names\n    \"\"\"\n    with open(json_path, 'r') as f:\n        coco = json.load(f)\n    images = {img['id']: img for img in coco['images']}\n    anns_by_image = defaultdict(list)\n    for ann in coco['annotations']:\n        anns_by_image[ann['image_id']].append(ann)\n    queries_by_image = defaultdict(list)\n    for query in coco.get('queries', []):\n        queries_by_image[query['image_id']].append(query)\n    sorted_image_ids = sorted(images.keys())\n    grouped = []\n    for image_id in sorted_image_ids:\n        image_info = images[image_id]\n        grouped.append({'image': image_info, 'annotations': anns_by_image.get(image_id, []), 'queries': queries_by_image.get(image_id, [])})\n    cat_id_to_name = {cat['id']: cat['name'] for cat in coco['categories']}\n    return (grouped, cat_id_to_name, queries_by_image)"
+        },
+        {
+          "op": "replace_once",
+          "old": "self._raw_data, self._cat_idx_to_text = load_coco_and_group_by_image(",
+          "new": "self._raw_data, self._cat_idx_to_text, self._queries_by_image = load_coco_and_group_by_image("
+        },
+        {
+          "op": "replace_definition",
+          "qualified_name": "COCO_FROM_JSON.loadQueriesAndAnnotationsFromDatapoint",
+          "source": "def loadQueriesAndAnnotationsFromDatapoint(self, idx):\n    \"\"\"\n        Load queries and annotations for a specific datapoint.\n\n        Args:\n            idx (int): Datapoint index\n\n        Returns:\n            Tuple of (queries, annotations) lists\n        \"\"\"\n    img_idx = idx // len(self.category_chunks)\n    chunk_idx = idx % len(self.category_chunks)\n    cat_chunk = self.category_chunks[chunk_idx]\n    queries = []\n    annotations = []\n    query_template = {'id': None, 'original_cat_id': None, 'object_ids_output': None, 'query_text': None, 'inst_query_text': None, 'query_processing_order': 0, 'ptr_x_query_id': None, 'ptr_y_query_id': None, 'image_id': 0, 'input_box': None, 'input_box_label': None, 'input_points': None, 'is_exhaustive': True}\n    annot_template = {'image_id': 0, 'bbox': None, 'area': None, 'segmentation': None, 'object_id': None, 'is_crowd': None, 'id': None}\n    raw_annotations = self._raw_data[img_idx]['annotations']\n    raw_queries = self._raw_data[img_idx].get('queries', [])\n    image_info = self._raw_data[img_idx]['image']\n    (width, height) = (image_info['width'], image_info['height'])\n    cat_id_to_anns = defaultdict(list)\n    for ann in raw_annotations:\n        cat_id_to_anns[ann['category_id']].append(ann)\n    raw_queries_by_cat = defaultdict(list)\n    for query in raw_queries:\n        raw_queries_by_cat[query.get('original_cat_id')].append(query)\n    annotations_by_cat_sorted = [(cat_id, cat_id_to_anns[cat_id]) for cat_id in cat_chunk]\n    for (cat_id, anns) in annotations_by_cat_sorted:\n        if len(anns) == 0 and (not self.include_negatives):\n            continue\n        cur_ann_ids = []\n        orig_ann_id_to_local_id = {}\n        for ann in anns:\n            annotation = annot_template.copy()\n            annotation['id'] = len(annotations)\n            annotation['object_id'] = annotation['id']\n            annotation['is_crowd'] = ann['iscrowd']\n            normalized_boxes = convert_boxlist_to_normalized_tensor([ann['bbox']], width, height)\n            bbox = normalized_boxes[0]\n            annotation['area'] = (bbox[2] * bbox[3]).item()\n            annotation['bbox'] = bbox\n            if 'segmentation' in ann and ann['segmentation'] is not None and (ann['segmentation'] != []):\n                annotation['segmentation'] = ann_to_rle(ann['segmentation'], im_info=image_info)\n            annotations.append(annotation)\n            cur_ann_ids.append(annotation['id'])\n            orig_ann_id_to_local_id[ann['id']] = annotation['id']\n        if len(raw_queries_by_cat.get(cat_id, [])) > 0:\n            for raw_query in raw_queries_by_cat[cat_id]:\n                query = query_template.copy()\n                query['id'] = len(queries)\n                query['original_cat_id'] = cat_id\n                query['query_text'] = raw_query.get('query_text', self._cat_idx_to_text[cat_id] if self.prompts is None else self.prompts[cat_id])\n                query['inst_query_text'] = raw_query.get('inst_query_text', image_info['text_inst_input'])\n                raw_obj_ids = raw_query.get('object_ids_output')\n                if raw_obj_ids is None:\n                    query['object_ids_output'] = cur_ann_ids\n                else:\n                    remapped_obj_ids = [orig_ann_id_to_local_id[obj_id] for obj_id in raw_obj_ids if obj_id in orig_ann_id_to_local_id]\n                    query['object_ids_output'] = remapped_obj_ids if len(remapped_obj_ids) > 0 else cur_ann_ids\n                query['input_box'] = raw_query.get('input_box')\n                query['input_box_label'] = raw_query.get('input_box_label')\n                query['input_points'] = raw_query.get('input_points')\n                query['is_exhaustive'] = raw_query.get('is_exhaustive', True)\n                queries.append(query)\n        else:\n            query = query_template.copy()\n            query['id'] = len(queries)\n            query['original_cat_id'] = cat_id\n            query['query_text'] = self._cat_idx_to_text[cat_id] if self.prompts is None else self.prompts[cat_id]\n            query['inst_query_text'] = image_info['text_inst_input']\n            query['object_ids_output'] = cur_ann_ids\n            queries.append(query)\n    return (queries, annotations)"
+        }
+      ],
+      "result_sha256": "4a9194d36170a8a268c3e2f689b4c332f614d969575167d7660dc2724524d9ac"
+    },
+    {
+      "path": "sam3/sam3/train/loss/sam3_loss.py",
+      "upstream_sha256": "388dd84fd75d2a69479c83b404f61868d04468a09172c4f83ecd40d403232388",
+      "operations": [
+        {
+          "op": "replace_once",
+          "old": "            indices = out[\"indices\"]",
+          "new": "            indices = out.get(\"indices\")\n            if indices is None:\n                if self.matcher is None:\n                    raise KeyError(\"Missing matcher indices and no matcher configured\")\n                indices = self.matcher(out, targets)"
+        }
+      ],
+      "result_sha256": "9fb2664889b631ff0ccd39e54664e6fcd430f5135e890b71978697eb15e647bf"
+    },
+    {
+      "path": "sam3/sam3/train/trainer.py",
+      "upstream_sha256": "0be9aff270da3df09f2cd6e8b67de6647eee6d1056ce0ed66e9881baba612ee7",
+      "operations": [
+        {
+          "op": "replace_once",
+          "old": "extra_loss_mts[k].update(v.item(), batch_size)",
+          "new": "extra_loss_mts[k].update(v.item(), self._extra_loss_meter_weight(k, batch_size))"
+        },
+        {
+          "op": "replace_once",
+          "old": "extra_loss.item(), batch_size",
+          "new": "extra_loss.item(), self._extra_loss_meter_weight(extra_loss_key, batch_size)"
+        },
+        {
+          "op": "replace_once",
+          "old": "            \"best_meter_values\": self.best_meter_values,",
+          "new": "            \"best_meter_values\": self.best_meter_values,\n            \"checkpoint_role_records\": self.checkpoint_role_records,\n            \"latest_val_outputs\": self.latest_val_outputs,\n            \"validation_event_index\": self.validation_event_index,\n            \"completed_training_epochs\": self.completed_training_epochs,"
+        },
+        {
+          "op": "replace_once",
+          "old": "        self.best_meter_values = checkpoint.get(\"best_meter_values\", {})",
+          "new": "        self.best_meter_values = checkpoint.get(\"best_meter_values\", {})\n        self.checkpoint_role_records = checkpoint.get(\"checkpoint_role_records\", {})\n        self.latest_val_outputs = checkpoint.get(\"latest_val_outputs\")\n        self.validation_event_index = checkpoint.get(\"validation_event_index\", 0)\n        self.completed_training_epochs = checkpoint.get(\"completed_training_epochs\", self.epoch)"
+        },
+        {
+          "op": "append",
+          "source": "\n# Versioned, authorized fundus compatibility layer. Native compute methods are inherited.\n_UpstreamTrainer = Trainer\n_UpstreamCheckpointConf = CheckpointConf\nfrom sam3_spi_backend.trainer import Trainer, CheckpointConf\n"
+        }
+      ],
+      "result_sha256": "09a1f0a390fcd72260f2387b7c64dc14cad8e4c2c21afbc54cddbf85c128b595"
+    },
+    {
+      "path": "sam3/sam3/train/utils/train_utils.py",
+      "upstream_sha256": "25d1a4d87a5d18bd88bf37bc50f6c1f9285d4903cdfa8d1e1263a187c603800c",
+      "operations": [
+        {
+          "op": "replace_definition",
+          "qualified_name": "log_env_variables",
+          "source": "def log_env_variables():\n    sensitive = (\"TOKEN\", \"KEY\", \"SECRET\", \"PASSWORD\", \"AUTH\", \"CREDENTIAL\")\n    values = []\n    for key in sorted(os.environ):\n        value = \"[REDACTED]\" if any(s in key.upper() for s in sensitive) else os.environ[key]\n        values.append(f\"{key}={value}\")\n    logging.info(\"Logging ENV_VARIABLES\\n\" + \"\\n\".join(values))"
+        }
+      ],
+      "result_sha256": "a4d4983db4816f099e3674fd7dc6ae4352a5c53286216d0c1159607d7786ab8b"
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "commit": "5656d47bef4f48f9b1952b2a30cde9594b3f7d39",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7319,
+      "sha256": "1800b7530a0efb0988cbd7c9cf0179eb4f3b8cb3b7997630c1f5701a15afb412"
+    },
+    {
+      "path": "sam3/pyproject.toml",
+      "bytes": 2739,
+      "sha256": "f8acab9582e66ebeea6e1a4b8aee80b571631560849afa9e7c1de61cf0890263"
+    },
+    {
+      "path": "sam3/sam3/__init__.py",
+      "bytes": 185,
+      "sha256": "7e0230eec57e2f971e43b01f97d73ce41ad6b7f5ec5e84789c5f1084b18abf57"
+    },
+    {
+      "path": "sam3/sam3/agent/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/agent/agent_core.py",
+      "bytes": 26068,
+      "sha256": "95c2a2fb9b6d9afc1eb5abe1dc42b3a49b4d9e68f3e60f47d02eccb22a78f46b"
+    },
+    {
+      "path": "sam3/sam3/agent/client_llm.py",
+      "bytes": 7685,
+      "sha256": "92f0acc229c058799bb27003a2a7c4dc41403cbc1ac52fb36d5c563aca44ca8c"
+    },
+    {
+      "path": "sam3/sam3/agent/client_sam3.py",
+      "bytes": 5150,
+      "sha256": "5a16a8069fa86ab3e1e06aa34eeb4c65a53a53512018d502dabbed5a91a1653c"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/boxes.py",
+      "bytes": 14580,
+      "sha256": "14cd16491396e2e1b991b57b5fea4055ac5cf7a45e6625d0a79489f7963d7a39"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/color_map.py",
+      "bytes": 3630,
+      "sha256": "71a5a89d36322305b3283e0108b79086e8a0a3c0fd547dde4385bb2d9d60b955"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/keypoints.py",
+      "bytes": 9033,
+      "sha256": "ed90285d873b129d4d229aaae0274f453341af3240bfa8d9245a395fe74edaf4"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/mask_overlap_removal.py",
+      "bytes": 4806,
+      "sha256": "b56ee1c28bda84f0179ff95a43ee505ab6d040ba98901f7799e3ec8cce81eb0d"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/masks.py",
+      "bytes": 20075,
+      "sha256": "1db297ba220d3cc78c99b9b2935c5af011505a08ef283bc3edad8ca8112ee115"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/memory.py",
+      "bytes": 2628,
+      "sha256": "0571bec9c72b0b6f7405a5683c9ef013990be4134f11d02bd2080c35224081a9"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/rle.py",
+      "bytes": 4229,
+      "sha256": "169d1898896c24ffdbb4ddf8424ee456826e430f6e163a3f708f6caa7fd2e262"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/roi_align.py",
+      "bytes": 3121,
+      "sha256": "e386ce522b277938f064f87294a9fdfcdee5d063acd790d465943cd25c0c0845"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/rotated_boxes.py",
+      "bytes": 19748,
+      "sha256": "0be2ad99a365beff57e4a4b28d0a273e237bd72491b19dadbca2eeea6490260a"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/som_utils.py",
+      "bytes": 12006,
+      "sha256": "ac23849884bad12053815e826043f083c06f1807bc183c4eaaad2c02ed726e6a"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/visualizer.py",
+      "bytes": 63244,
+      "sha256": "c706c0f359ea6de1b3152a3f26b7f18abf8a6053a5b0780cf5e90dbd2f08dac4"
+    },
+    {
+      "path": "sam3/sam3/agent/helpers/zoom_in.py",
+      "bytes": 6482,
+      "sha256": "1451978dacc0f74db1119ad967d7882f4817c65f50357bc4f29be144a93ea3bc"
+    },
+    {
+      "path": "sam3/sam3/agent/inference.py",
+      "bytes": 2236,
+      "sha256": "ec79f44298fde6607b1cbf9c38293ced4d5bd3844471c7c337bf013e9deb216a"
+    },
+    {
+      "path": "sam3/sam3/agent/viz.py",
+      "bytes": 3942,
+      "sha256": "61608cdd9fa91641f40635a338f83cd54ab2658ce4ae9b317544f6738420b35b"
+    },
+    {
+      "path": "sam3/sam3/eval/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/eval/cgf1_eval.py",
+      "bytes": 26245,
+      "sha256": "a35d79e314bbcbb756102593e8cfc2a2cdec80dd4084c2b3bf6ccca97e9e353c"
+    },
+    {
+      "path": "sam3/sam3/eval/coco_eval.py",
+      "bytes": 36243,
+      "sha256": "8e3a6371a5e898a35a7b3fba7bfe54892680f9ba78b015672baf5a316189a449"
+    },
+    {
+      "path": "sam3/sam3/eval/coco_eval_offline.py",
+      "bytes": 9389,
+      "sha256": "11b4e8def01d40f2bf18656071bfa5481f7b8215f3c331ce2d96b66bc24c94d4"
+    },
+    {
+      "path": "sam3/sam3/eval/coco_reindex.py",
+      "bytes": 8111,
+      "sha256": "8735a90d60d19eb12d22c666fd144d9cd8168c0c705ad32e479b4cfb59c52e2e"
+    },
+    {
+      "path": "sam3/sam3/eval/coco_writer.py",
+      "bytes": 11845,
+      "sha256": "e5c430db7af53255cdf8e9cc2ce3e045d808aa92152413b46dbb7d051f2b88f1"
+    },
+    {
+      "path": "sam3/sam3/eval/conversion_util.py",
+      "bytes": 7154,
+      "sha256": "b08e3b293043d96d0bb6052e791860e33dbe4c764b2238c9763ac4862702e58b"
+    },
+    {
+      "path": "sam3/sam3/eval/demo_eval.py",
+      "bytes": 25090,
+      "sha256": "d7f9eb0e1f2c7283db593a3e7bba373a2ba77e8cf39fb3a2919ea3fd21b14530"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/__init__.py",
+      "bytes": 15,
+      "sha256": "ab3f3cdd96b0de714abf67c354c9e0d93b18f45c58eee8ef918c37fd10d3b143"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/run_ytvis_eval.py",
+      "bytes": 5017,
+      "sha256": "f00044ee2ffcea9ba29f9f723c3bb5a43bc00bef100934703044b2db7a442433"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/__init__.py",
+      "bytes": 83,
+      "sha256": "3b2ae56a06e232e2425f6279642376bcb3cd1b774b164c04a553d172b34350f2"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/_timing.py",
+      "bytes": 2344,
+      "sha256": "454f8714cfe30b971a4918b27b3b9f2e8efde8ce4fbc8de0970b5fea4bdc3857"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/datasets/__init__.py",
+      "bytes": 79,
+      "sha256": "551a256f6be1c49c965fa09ad8f96edbe7f1743da2d751520306ead848c982b7"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/datasets/_base_dataset.py",
+      "bytes": 17923,
+      "sha256": "367fd0d7eb9310ebffa007a4913e2fe0a2d6be498c452f9c8fbbad27b5d3558b"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/datasets/tao_ow.py",
+      "bytes": 36475,
+      "sha256": "2c39a5b95d2743f652d4c0d1ebb3a3ec23ee650ad5c7c90df9477e4107748477"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/datasets/youtube_vis.py",
+      "bytes": 23997,
+      "sha256": "71367e883b40b5d2f88c30e8ce37880b3f6b1938866330fc28c0664ea59b530d"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/eval.py",
+      "bytes": 17009,
+      "sha256": "f36d954daa5407e483c16e8e75f85d9990218a12ba5c5d22037e3888f04ad013"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/metrics/__init__.py",
+      "bytes": 64,
+      "sha256": "fc96fda4502163ed5718f22a344222f5271cd0cb4afe971137f00c28ead81f43"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/metrics/_base_metric.py",
+      "bytes": 5240,
+      "sha256": "c9358eae0f1e4d2d98aa19f928b3ca586cb1408d2d9b721b6b78ff8d188df5d9"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/metrics/count.py",
+      "bytes": 1611,
+      "sha256": "861b5bd039dc0f14f22bdb5af96c8a9f5a0b0fa16ec67dba07f1e61daf1a6380"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/metrics/hota.py",
+      "bytes": 11846,
+      "sha256": "11e52cddf32be47cdf1d148934de083c248b1c5b9e4cc9b068df53ba00e4d4ad"
+    },
+    {
+      "path": "sam3/sam3/eval/hota_eval_toolkit/trackeval/utils.py",
+      "bytes": 6204,
+      "sha256": "1aad242ac06c41e642e81b69021e8fbddb79fc9742604265347ea347bacfa101"
+    },
+    {
+      "path": "sam3/sam3/eval/postprocessors.py",
+      "bytes": 28769,
+      "sha256": "e3b7033d49832a640a61c1db8dfcedd38d80183623ceaf63c8f9e2838189b3fa"
+    },
+    {
+      "path": "sam3/sam3/eval/saco_veval_eval.py",
+      "bytes": 4960,
+      "sha256": "4fbbf2fd466fdf9e7a8143a9ec91c46261d96e4f764445f90fd84e1e8b5f361c"
+    },
+    {
+      "path": "sam3/sam3/eval/saco_veval_evaluators.py",
+      "bytes": 37137,
+      "sha256": "5c0257e3823aeb4538e4067c6fc622987bdc81470f7c1a4a59a5c8dc399a5bda"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/__init__.py",
+      "bytes": 102,
+      "sha256": "7e8678ba4a76d5237b2a2299dabaa698a8f807ef7a37e4fefeebb1ca9f6d6688"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/_timing.py",
+      "bytes": 2355,
+      "sha256": "007e669a566dfc4ee75242e3abed51b0d2dd03e5f0a1fbc7f56053fdfa0df904"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/config.py",
+      "bytes": 5659,
+      "sha256": "b7aff4d83a4eeb40a0fba83ceb03feb1a92fb7f9643c523f1ddebe8cd1aac2c9"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/datasets/__init__.py",
+      "bytes": 86,
+      "sha256": "a52f9e7263ad2c037b565fce40d411701e47c3f50066584903430c4649690716"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/datasets/_base_dataset.py",
+      "bytes": 17867,
+      "sha256": "420bc51d4dd3d15332fc66bb52a5e1426b87161b30b741713cdbe10439530def"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/datasets/coco.py",
+      "bytes": 25367,
+      "sha256": "36de1e34f0c4e7c4b021e5db572fb1faa815b14326d593cc29e06c8076ba06b9"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/datasets/tao.py",
+      "bytes": 26330,
+      "sha256": "55d500b58e1ba43abc1a58e21e9ca19d62e902f7a0f8d0965a5c0a0d34aaf6a8"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/eval.py",
+      "bytes": 10632,
+      "sha256": "29560bfce95c972258e3ea4e00651f00a18bf84121e2b5be049890290d9ad9ab"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/metrics/__init__.py",
+      "bytes": 50,
+      "sha256": "7214ffd9cd6a78e3ba3177403f6fdcee466a449937cf6726512c9f7cbfdb3dc4"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/metrics/_base_metric.py",
+      "bytes": 5185,
+      "sha256": "7c1bd1f4c33966a31344a0d3d9274b237da802d2c6e7daee1526979e7de3b332"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/metrics/teta.py",
+      "bytes": 15594,
+      "sha256": "268a7030bc086c5388331ed40b1d14f0b2121062dd24054c3debf9ac3e112cf3"
+    },
+    {
+      "path": "sam3/sam3/eval/teta_eval_toolkit/utils.py",
+      "bytes": 1281,
+      "sha256": "0d6e3378c7936c75693ca0f32014e35b3e8666414075c4f9e03bd5cdebe7bc4d"
+    },
+    {
+      "path": "sam3/sam3/eval/ytvis_coco_wrapper.py",
+      "bytes": 6059,
+      "sha256": "724c7e2f97f93ea1b988717f185cc9f221e6eded2df2336bb2e99b04c2420f40"
+    },
+    {
+      "path": "sam3/sam3/eval/ytvis_eval.py",
+      "bytes": 17027,
+      "sha256": "a5107f58adce8a56f7d6c6d74cae295030754730beda244d9f99b168310b35ec"
+    },
+    {
+      "path": "sam3/sam3/logger.py",
+      "bytes": 1820,
+      "sha256": "04bb9eb7eeb5079d55a685984a062f0715d76a3d8948f9f1c05a8230b704ded2"
+    },
+    {
+      "path": "sam3/sam3/model/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/model/act_ckpt_utils.py",
+      "bytes": 4331,
+      "sha256": "3ea2eef843dd933560475d6caadb6b658297e17aee1e846294646b250d552b70"
+    },
+    {
+      "path": "sam3/sam3/model/box_ops.py",
+      "bytes": 5989,
+      "sha256": "b8eeb15be8835d1caf6bf97cb7b86c78a1678237741f00f72c54caaf6937ce9e"
+    },
+    {
+      "path": "sam3/sam3/model/data_misc.py",
+      "bytes": 6350,
+      "sha256": "b245774977bbb1ad408023892e235c2130dd1d61806437874aeadf4701ce6670"
+    },
+    {
+      "path": "sam3/sam3/model/decoder.py",
+      "bytes": 46374,
+      "sha256": "8060e41434bfc95d35d2f0f1e74d473eb4f8f991de2da8aaadde8a6bfe0d060c"
+    },
+    {
+      "path": "sam3/sam3/model/edt.py",
+      "bytes": 8374,
+      "sha256": "e59289d361ee9ade6f9bcbd42dfd834a939b86ee25ee150a799e2857e4bcb986"
+    },
+    {
+      "path": "sam3/sam3/model/encoder.py",
+      "bytes": 34417,
+      "sha256": "8ae8ed7b84c739ed75fd4783bd6cd30aff48a3e0e8104f44c6db8aace95d55c1"
+    },
+    {
+      "path": "sam3/sam3/model/geometry_encoders.py",
+      "bytes": 33585,
+      "sha256": "a1f52402c4f20fcd833b5b9ba375f266354c71cd4dcdeb92ff18b68737272bfc"
+    },
+    {
+      "path": "sam3/sam3/model/io_utils.py",
+      "bytes": 26914,
+      "sha256": "a883f422297c442ec8a1faa425dba691bc3c6e81ac2e07638a73be8fe70c4d55"
+    },
+    {
+      "path": "sam3/sam3/model/lora.py",
+      "bytes": 2206,
+      "sha256": "4fd546d74a1f8e3d7e653fe1d76246ed504df6ca67a2a86027669be772858cd6"
+    },
+    {
+      "path": "sam3/sam3/model/maskformer_segmentation.py",
+      "bytes": 19792,
+      "sha256": "3d2637c779bb1aeb894be80844d8d1f93f73b81bf6d214b1987761c95c62fa0e"
+    },
+    {
+      "path": "sam3/sam3/model/memory.py",
+      "bytes": 6686,
+      "sha256": "613864e7e917536e39e7a36ea6439139ad71c9fde8476dd27854ed5e722df02c"
+    },
+    {
+      "path": "sam3/sam3/model/model_misc.py",
+      "bytes": 15009,
+      "sha256": "2823cbb2448fc450e7b8c11c121343d106edceff2dec9945c6ed39b2ed7f54ae"
+    },
+    {
+      "path": "sam3/sam3/model/necks.py",
+      "bytes": 4187,
+      "sha256": "d3a96752fbca76588550c3a7b858e1d8b05184c4033e353d97988098e1dbf5b1"
+    },
+    {
+      "path": "sam3/sam3/model/position_encoding.py",
+      "bytes": 4872,
+      "sha256": "3523232c59e970f8f8b75b226038ff58a8be8454f2eb66f70789ea4361d5c975"
+    },
+    {
+      "path": "sam3/sam3/model/sam1_task_predictor.py",
+      "bytes": 19586,
+      "sha256": "e62aa62ea32cbe07ea9c1914dd6fe920f8c8ab3de7b4f91207c96760f8a12f1d"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_image.py",
+      "bytes": 52228,
+      "sha256": "88c71229c75b1b148c622a98a9ab096c3582d6ff8219eadb16eb70fa35a680f9"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_image_processor.py",
+      "bytes": 9031,
+      "sha256": "fe07c6fae0c8380998d396fbe88a6819d8531a460e3b14528e0a24385109db41"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_tracker_base.py",
+      "bytes": 59431,
+      "sha256": "aa474bdabb431b469976c990082b2d3e06ce912aaf9c285a360b9b9f95e3db2c"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_tracker_utils.py",
+      "bytes": 18594,
+      "sha256": "b5d15f44eb945d5c130fcde5fac634cc26e2bfa0ca28bcfcf8dc9a8312fed57d"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_tracking_predictor.py",
+      "bytes": 68888,
+      "sha256": "667c7fa187a0be220771bc687cb6a5bb8ca9fc351d6c1f2532462f16262dc060"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_video_base.py",
+      "bytes": 84091,
+      "sha256": "c69f00eaa09cb3c5c69893cc0277d68ebaa23fba7cd29c228a27456f1a422db9"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_video_inference.py",
+      "bytes": 77093,
+      "sha256": "bfa870c8141e7fde2553108a8b1bc2c5d41bc9b750c35fe92881b019ee0e4f65"
+    },
+    {
+      "path": "sam3/sam3/model/sam3_video_predictor.py",
+      "bytes": 22357,
+      "sha256": "e5a1ccb4c2994f5beebe1c77a9b2030e3bea415616ebd372574fdc0780b66529"
+    },
+    {
+      "path": "sam3/sam3/model/text_encoder_ve.py",
+      "bytes": 11259,
+      "sha256": "8b72a73ca67e877fe7cd870c608f7863c51f2015b28c98518cc502233e05966a"
+    },
+    {
+      "path": "sam3/sam3/model/text_encoder_ve_ada.py",
+      "bytes": 18809,
+      "sha256": "720c7959112a1c99e9ad715cbad8127c4b6bcf7a4f236264a7f08dcf2776de82"
+    },
+    {
+      "path": "sam3/sam3/model/tokenizer_ve.py",
+      "bytes": 8831,
+      "sha256": "ca5aa97c29b4d12baf0f57533b1afd65315301b107a3deb13af122d2a4ef4cf7"
+    },
+    {
+      "path": "sam3/sam3/model/utils/__init__.py",
+      "bytes": 217,
+      "sha256": "2f8defde9c530d8eb9f99cd91b7739a16033148e48f225a8bb7b5a9a059e27ce"
+    },
+    {
+      "path": "sam3/sam3/model/utils/misc.py",
+      "bytes": 2521,
+      "sha256": "5ce90b3757c048434a3f97b5911a589f9b270d33a4bbaf543cf29cc84727d10d"
+    },
+    {
+      "path": "sam3/sam3/model/utils/sam1_utils.py",
+      "bytes": 5030,
+      "sha256": "32901c4186c308dab778d621125631acd524ce56f09cfbc15d6894260b7fc40d"
+    },
+    {
+      "path": "sam3/sam3/model/utils/sam2_utils.py",
+      "bytes": 8316,
+      "sha256": "1ac885372bc4f2ed74de2c53db0d5fcbc050796869ff2e7e3341320b1d960d11"
+    },
+    {
+      "path": "sam3/sam3/model/vitdet.py",
+      "bytes": 32444,
+      "sha256": "3acb47c3b2bccc03a1227189a40e8ee289f563899ea457ab2f3cd5c78beb684c"
+    },
+    {
+      "path": "sam3/sam3/model/vl_combiner.py",
+      "bytes": 6586,
+      "sha256": "314b86cd8db686e0d41695c2795fc52eeebf0c66bb6478270135c2a588a13f21"
+    },
+    {
+      "path": "sam3/sam3/model_builder.py",
+      "bytes": 35163,
+      "sha256": "4ac4203bb9663e98ab1007f4542bcf64ff80a1525fbb6ca74d51f68edbf2a885"
+    },
+    {
+      "path": "sam3/sam3/perflib/__init__.py",
+      "bytes": 220,
+      "sha256": "7cae71169245da70023b817c405d689cc497e7c699851b2ed52fd00d2998c6d6"
+    },
+    {
+      "path": "sam3/sam3/perflib/associate_det_trk.py",
+      "bytes": 5428,
+      "sha256": "27bff477a4f5aa6ad1d0976b0273742fe2036fdf764eac753b11c5474672154c"
+    },
+    {
+      "path": "sam3/sam3/perflib/compile.py",
+      "bytes": 3248,
+      "sha256": "ab976a82638e67056c27a9777155f9f281921d677a2bd6a581f68c905d97d8ad"
+    },
+    {
+      "path": "sam3/sam3/perflib/connected_components.py",
+      "bytes": 2870,
+      "sha256": "ce815603808c9bce30a059f33c5002303a76fbda6d371e00a87bf25a9c91a08a"
+    },
+    {
+      "path": "sam3/sam3/perflib/fa3.py",
+      "bytes": 828,
+      "sha256": "eea8ada3bf3f648f8688e9875be13fa656f6a330fb659bcd6dec48a389e33d3e"
+    },
+    {
+      "path": "sam3/sam3/perflib/masks_ops.py",
+      "bytes": 2752,
+      "sha256": "59a5fb72f9f72d0fa8d1d914ceb6ba8d40508f6d2cc55e56fbae58a05fe95338"
+    },
+    {
+      "path": "sam3/sam3/perflib/nms.py",
+      "bytes": 3439,
+      "sha256": "0ba03b6c91bc66af4a8ac5d8faaebfcbae49a1e6d2e6767b392ac06cc91d1978"
+    },
+    {
+      "path": "sam3/sam3/perflib/tests/tests.py",
+      "bytes": 1868,
+      "sha256": "ac1381e533754f56781c68ca87f45f600aa3b0089eb2562f11c9590a36e4792d"
+    },
+    {
+      "path": "sam3/sam3/perflib/triton/connected_components.py",
+      "bytes": 15923,
+      "sha256": "63d3a990c4af3ee9647f5883f5c79b59cb2ab16805747f3ca5850e5281fdb018"
+    },
+    {
+      "path": "sam3/sam3/perflib/triton/nms.py",
+      "bytes": 4717,
+      "sha256": "b09ef33cb5c683b661caa3470b39675cbb87a76022c460ed67047cddc0dce7d3"
+    },
+    {
+      "path": "sam3/sam3/sam/__init__.py",
+      "bytes": 196,
+      "sha256": "7981afdea898f8ee6234140e22f6ad97c0c112afa7469d1573ecc0d5949d2d2d"
+    },
+    {
+      "path": "sam3/sam3/sam/common.py",
+      "bytes": 1355,
+      "sha256": "0125ea461f17391c11bf27768eef955ce9395c90ff9f6f9420e7c1bf35f474c0"
+    },
+    {
+      "path": "sam3/sam3/sam/mask_decoder.py",
+      "bytes": 13409,
+      "sha256": "c013fd88d0eb13163ccf5a25c8e52ea2304fdbce98fe7a0d468a990fa852dd76"
+    },
+    {
+      "path": "sam3/sam3/sam/prompt_encoder.py",
+      "bytes": 9262,
+      "sha256": "fe86875fced4729bf90ac1a26e8f3a7c718d183537a61b73966bd7bb35b8fe41"
+    },
+    {
+      "path": "sam3/sam3/sam/rope.py",
+      "bytes": 5919,
+      "sha256": "c0e5675f65779ce21ffd7bc8f59e87d0ececf4cd742b10b7ec481c0abb558a11"
+    },
+    {
+      "path": "sam3/sam3/sam/transformer.py",
+      "bytes": 12848,
+      "sha256": "831ed953630dea6e2239fb45ea13b3c6ba3f81ed724ce6ae3da6714216b842be"
+    },
+    {
+      "path": "sam3/sam3/train/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/configs/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sam3/sam3/train/configs/sam3i/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sam3/sam3/train/data/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/data/coco_json_loaders.py",
+      "bytes": 22411,
+      "sha256": "3dac409b81b021384870303b88dd97db39edcf4ce18b75a64edd8f07bfdf8ccb"
+    },
+    {
+      "path": "sam3/sam3/train/data/collator.py",
+      "bytes": 13096,
+      "sha256": "987b412ba57153dae902ce50417de85003bc209098882964835aef2e97a8738b"
+    },
+    {
+      "path": "sam3/sam3/train/data/sam3_image_dataset.py",
+      "bytes": 20252,
+      "sha256": "8fe9b3aadf549b53a1c293e5f24444a13d1c902b629e99e64fc53716d74bbe2c"
+    },
+    {
+      "path": "sam3/sam3/train/data/sam3_video_dataset.py",
+      "bytes": 15833,
+      "sha256": "44ba764e7624523c1e9c135a94a78b40ca9e386448f18e0050fd145862005c7d"
+    },
+    {
+      "path": "sam3/sam3/train/data/torch_dataset.py",
+      "bytes": 1739,
+      "sha256": "37bd234835c23c22ca6b63a94462a4e020fd3a270706ca49b560d464dca8563d"
+    },
+    {
+      "path": "sam3/sam3/train/loss/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/loss/loss_fns.py",
+      "bytes": 54478,
+      "sha256": "ede899a2d326b1e6f8a4ad9c1b86bc913d9495d83b6392f2b8bf8720c3d0c8a0"
+    },
+    {
+      "path": "sam3/sam3/train/loss/mask_sampling.py",
+      "bytes": 5135,
+      "sha256": "a7580f54a9e7d6d9a5efd313e2230bb2005c308a05a2e290bda1fe33500fa451"
+    },
+    {
+      "path": "sam3/sam3/train/loss/sam3_loss.py",
+      "bytes": 27023,
+      "sha256": "388dd84fd75d2a69479c83b404f61868d04468a09172c4f83ecd40d403232388"
+    },
+    {
+      "path": "sam3/sam3/train/loss/sigmoid_focal_loss.py",
+      "bytes": 11390,
+      "sha256": "bd02df0750fab1b26a32ff3a87002999eba72812e51315f609257b48499094cc"
+    },
+    {
+      "path": "sam3/sam3/train/masks_ops.py",
+      "bytes": 9631,
+      "sha256": "e03cc39e9f9d76384def85817389486e6e7f71e330390de5b544a7eed8d409f9"
+    },
+    {
+      "path": "sam3/sam3/train/matcher.py",
+      "bytes": 34370,
+      "sha256": "6ff91db3aaeb663fa8ca1d3c8767f03647ce1b2ae03a883a930dfe10fd4eb6b7"
+    },
+    {
+      "path": "sam3/sam3/train/nms_helper.py",
+      "bytes": 11489,
+      "sha256": "0573d5248ae255122b3947b5861f117f814d0f980677fe3cb50ea4d489f3a606"
+    },
+    {
+      "path": "sam3/sam3/train/optim/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/optim/optimizer.py",
+      "bytes": 19745,
+      "sha256": "ac18a51f6615a918b66e6409ecf51150f5c64812a5365d16d91a89971540435a"
+    },
+    {
+      "path": "sam3/sam3/train/optim/schedulers.py",
+      "bytes": 1164,
+      "sha256": "99b9c814ab233ae04bbeb8c1238013c443080dcb9dcdbaa0f125b2f5d2f519d0"
+    },
+    {
+      "path": "sam3/sam3/train/train.py",
+      "bytes": 15502,
+      "sha256": "165d116825c458ae9161d3d81d51c26e86cbbc7e159a9d7662d318e3856cb66a"
+    },
+    {
+      "path": "sam3/sam3/train/trainer.py",
+      "bytes": 56151,
+      "sha256": "0be9aff270da3df09f2cd6e8b67de6647eee6d1056ce0ed66e9881baba612ee7"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/basic.py",
+      "bytes": 15047,
+      "sha256": "1dc3b43616b77150aba735871afef533cb33bb5ed35ff03d1ea46123fe828810"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/basic_for_api.py",
+      "bytes": 54113,
+      "sha256": "9c117d59717fa68d456319d4d8715ae831140b97d43a347f79e002d82a46a26d"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/filter_query_transforms.py",
+      "bytes": 22888,
+      "sha256": "206aba759f652674903a7d9b778899ae130cfbf99940d912bb2e3796ec1b3fbc"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/point_sampling.py",
+      "bytes": 13403,
+      "sha256": "5c8cb12a4f2822cfb38488060982fd8e82932b7a88da12a8c6dbe6591c539797"
+    },
+    {
+      "path": "sam3/sam3/train/transforms/segmentation.py",
+      "bytes": 7050,
+      "sha256": "9389f42d82fcc12d5045861b8c6618879cd811ec069c0fec28eabbd96ed653d4"
+    },
+    {
+      "path": "sam3/sam3/train/utils/__init__.py",
+      "bytes": 73,
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "sam3/sam3/train/utils/checkpoint_utils.py",
+      "bytes": 11612,
+      "sha256": "31987155ea263f6d1a78cb5f56f55b60f0b2514fe706f9462542bb1c96c0d4f3"
+    },
+    {
+      "path": "sam3/sam3/train/utils/distributed.py",
+      "bytes": 19393,
+      "sha256": "8937fe092cab7e81146d99f0e7f49b21992139a3d7bcc4e49c57b95052bef37c"
+    },
+    {
+      "path": "sam3/sam3/train/utils/logger.py",
+      "bytes": 7435,
+      "sha256": "823abbe5c3f5a66bc81ee35ed2d582b92a21abf0ef8a0ceb0d043ea1b38ad08f"
+    },
+    {
+      "path": "sam3/sam3/train/utils/train_utils.py",
+      "bytes": 8746,
+      "sha256": "25d1a4d87a5d18bd88bf37bc50f6c1f9285d4903cdfa8d1e1263a187c603800c"
+    },
+    {
+      "path": "sam3/sam3/visualization_utils.py",
+      "bytes": 30466,
+      "sha256": "6928199cc05fb1c7e2f5c765ec3c20b8f376312f493bf00f4a102c4776e181bc"
+    },
+    {
+      "path": "sam3/assets/bpe_simple_vocab_16e6.txt.gz",
+      "bytes": 1356917,
+      "sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+    }
+  ]
+}

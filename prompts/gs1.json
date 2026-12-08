@@ -1,0 +1,59 @@
+{
+  "format": "sam3-spi-prompts-v1",
+  "categories": {
+    "1": "disc",
+    "2": "cup"
+  },
+  "templates": {
+    "1": {
+      "query_text": "disc",
+      "inst_query_text": {
+        "concept": [
+          "optic disc (optic nerve head)"
+        ],
+        "simple_query": [
+          "Segment the optic disc, the optic nerve head, as the closed round or vertically oval outer connected region in the fundus image."
+        ],
+        "complex_query": [
+          "Segment the optic disc (optic nerve head): a highly recognizable connected fundus region with a complete closed outer boundary, usually round or vertically oval, pale red to orange-red or pink, forming the outer anatomical structure that contains the optic cup."
+        ]
+      },
+      "text_inst_input": {
+        "concept": [
+          "optic disc (optic nerve head)"
+        ],
+        "simple_query": [
+          "Segment the optic disc, the optic nerve head, as the closed round or vertically oval outer connected region in the fundus image."
+        ],
+        "complex_query": [
+          "Segment the optic disc (optic nerve head): a highly recognizable connected fundus region with a complete closed outer boundary, usually round or vertically oval, pale red to orange-red or pink, forming the outer anatomical structure that contains the optic cup."
+        ]
+      }
+    },
+    "2": {
+      "query_text": "cup",
+      "inst_query_text": {
+        "concept": [
+          "optic cup"
+        ],
+        "simple_query": [
+          "Segment the optic cup as the central pale round or horizontally oval region located entirely within the optic disc."
+        ],
+        "complex_query": [
+          "Segment the optic cup: the central region fully enclosed by the optic disc boundary, commonly circular or horizontally oval, appearing pale, yellow-white, or light gray-white, with brightness and color clearly lighter than the surrounding optic disc tissue."
+        ]
+      },
+      "text_inst_input": {
+        "concept": [
+          "optic cup"
+        ],
+        "simple_query": [
+          "Segment the optic cup as the central pale round or horizontally oval region located entirely within the optic disc."
+        ],
+        "complex_query": [
+          "Segment the optic cup: the central region fully enclosed by the optic disc boundary, commonly circular or horizontally oval, appearing pale, yellow-white, or light gray-white, with brightness and color clearly lighter than the surrounding optic disc tissue."
+        ]
+      }
+    }
+  }
+}

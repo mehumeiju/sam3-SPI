@@ -1,0 +1,38 @@
+{
+  "D0": {
+    "stage": "adapter_concept",
+    "prompt_field": "concept",
+    "bbox": false,
+    "text_type": 2
+  },
+  "D1": {
+    "stage": "adapter_simple",
+    "prompt_field": "simple_query",
+    "bbox": false,
+    "text_type": 2
+  },
+  "D2": {
+    "stage": "adapter_complex",
+    "prompt_field": "complex_query",
+    "bbox": false,
+    "text_type": 2
+  },
+  "D3": {
+    "stage": "adapter_concept",
+    "prompt_field": "concept",
+    "bbox": true,
+    "text_type": 2
+  },
+  "D4": {
+    "stage": "adapter_simple",
+    "prompt_field": "simple_query",
+    "bbox": true,
+    "text_type": 2
+  },
+  "D5": {
+    "stage": "adapter_complex",
+    "prompt_field": "complex_query",
+    "bbox": true,
+    "text_type": 2
+  }
+}
